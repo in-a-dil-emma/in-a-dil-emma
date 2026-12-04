@@ -1,4 +1,14 @@
-# LGBT rights or fuck off 🏳️‍🌈
+**LGBT rights or fuck off** 🏳️‍🌈
+
+## Contribution grid
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/in-a-dil-emma/in-a-dil-emma/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/in-a-dil-emma/in-a-dil-emma/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/in-a-dil-emma/in-a-dil-emma/output/github-contribution-grid-snake.svg">
+</picture>
+
+[Credit](https://github.com/Platane/snk)
 
 <img src="agender-cat.svg" alt="An illustration of a cat with the Agender LGBT pride flag overlayed and cropped to the cat's outline." width="64" height="64">
 
