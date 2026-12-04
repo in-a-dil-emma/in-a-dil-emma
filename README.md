@@ -1,5 +1,7 @@
 **LGBT rights or fuck off** 🏳️‍🌈
 
+<img src="agender-cat.svg" alt="A clipart of a cat, overlayed with the Agender LGBT pride flag" width="64" height="64">
+
 ## Contribution grid
 
 <picture>
@@ -9,8 +11,6 @@
 </picture>
 
 [Credit](https://github.com/Platane/snk)
-
-<img src="agender-cat.svg" alt="An illustration of a cat with the Agender LGBT pride flag overlayed and cropped to the cat's outline." width="64" height="64">
 
 ## Things I use
 
@@ -22,9 +22,11 @@
 | NixOS   | Linux Distribution   |
 | Krita   | Digital Art Program  |
 
-## E-Mail & Monetary support
+## (E-Mail) Contact
 
 📧 do-not-spam-me-please@emma.pizza
+
+## Support
 
 Do you like what I make? Do you have spare change? Do you like giving away money? Yes?
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z41VOL8H)
